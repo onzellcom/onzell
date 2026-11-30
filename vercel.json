@@ -5,6 +5,10 @@
     {
       "source": "/catalogo",
       "destination": "/catalogo-movilidad-a09f97f02bbc161deae1a071.html"
+    },
+    {
+      "source": "/fotos/catalogo/:path*",
+      "destination": "https://micasaia.com/wp-content/uploads/:path*"
     }
   ]
 }
