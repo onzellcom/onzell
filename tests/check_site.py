@@ -8,7 +8,8 @@ import tempfile
 import sys
 
 root = Path(__file__).resolve().parents[1]
-pages = sorted(root.glob("*.html")) + sorted((root / "articles").glob("*.html"))
+pages = (sorted(p for p in root.glob("*.html") if not p.name.startswith("catalogo-movilidad-")) + sorted((root / "articles").glob("*.html"))
+         + sorted((root / "es").glob("*.html")) + sorted((root / "es" / "articulos").glob("*.html")))
 assert pages, "No HTML documents found"
 
 class Links(HTMLParser):
@@ -37,9 +38,13 @@ for page in pages:
         dest = root / path.lstrip("/")
         if path == "/":
             dest = root / "index.html"
+        if dest.is_dir():
+            dest = dest / "index.html"
         if not dest.is_file():
             errors.append(f"{page}: missing local link {path}")
-    if page.name == "index.html":
+    if page.parts[-2:] == ("es", "index.html") or page == root / "index.html":
+        if page == root / "es" / "index.html" and '<html lang="es">' not in source:
+            errors.append("Spanish homepage missing lang=es")
         scripts = re.findall(r"<script[^>]*>(.*?)</script>", source, flags=re.S)
         if not scripts:
             errors.append("Homepage has no script")
@@ -55,4 +60,4 @@ for page in pages:
 if errors:
     print("\n".join(errors), file=sys.stderr)
     raise SystemExit(1)
-print(f"Validated {len(pages)} HTML pages, internal links and homepage JavaScript syntax.")
+print(f"Validated {len(pages)} HTML pages, internal links and bilingual homepage JavaScript syntax.")

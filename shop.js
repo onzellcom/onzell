@@ -1,4 +1,6 @@
 "use strict";
+const isSpanish=document.documentElement.lang.toLowerCase().startsWith("es");
+const tr=(en,es)=>isSpanish?es:en;
 (async()=>{const status=document.getElementById("offer-status"),grid=document.getElementById("offer-grid");
 const message=t=>status.textContent=t;
 try{
@@ -13,14 +15,14 @@ try{
   let target;try{target=new URL(entry.affiliateUrl)}catch{continue}
   if(target.protocol!=="https:"||target.username||target.password)continue;
   const card=document.createElement("article");card.className="offer";
-  if(entry.imageUrl){try{const imgUrl=new URL(entry.imageUrl);if(imgUrl.protocol==="https:"){const img=document.createElement("img");img.src=imgUrl.href;img.loading="lazy";img.alt=entry.imageAlt||("Product photo for "+entry.title);card.append(img)}}catch{}}
+  if(entry.imageUrl){try{const imgUrl=new URL(entry.imageUrl);if(imgUrl.protocol==="https:"){const img=document.createElement("img");img.src=imgUrl.href;img.loading="lazy";img.alt=entry.imageAlt||(tr("Product photo for ","Fotografía del producto ")+entry.title);card.append(img)}}catch{}}
   const merchant=document.createElement("div");merchant.className="merchant";merchant.textContent=entry.merchantName;card.append(merchant);
   const heading=document.createElement("h2");heading.textContent=entry.title;card.append(heading);
   if(entry.summary){const p=document.createElement("p");p.textContent=entry.summary;card.append(p)}
-  const link=document.createElement("a");link.className="button";link.href=target.href;link.rel="sponsored noopener noreferrer";link.target="_blank";link.textContent="Visit merchant (paid link)";card.append(link);
-  const note=document.createElement("small");note.textContent="Confirm price, availability and shipping directly with the merchant.";card.append(note);
+  const link=document.createElement("a");link.className="button";link.href=target.href;link.rel="sponsored noopener noreferrer";link.target="_blank";link.textContent=tr("Visit merchant (paid link)","Visitar tienda (enlace de afiliado)");card.append(link);
+  const note=document.createElement("small");note.textContent=tr("Confirm price, availability and shipping directly with the merchant.","Confirma el precio, la disponibilidad y el envío directamente con el comercio.");card.append(note);
   grid.append(card);count++;
  }
- message(count?count+" approved merchant recommendation"+(count===1?"":"s")+" available.":"Our partner collections are being prepared. Explore the magazine while we verify merchant approvals.");
-}catch{message("Our partner collections are being prepared. Browse our magazine while offers are being verified.");}
+ message(count?(isSpanish?count+" recomendaciones de comercios colaboradores disponibles.":count+" approved merchant recommendation"+(count===1?"":"s")+" available."):tr("Our partner collections are being prepared. Explore the magazine while we verify merchant approvals.","Estamos preparando nuestras selecciones de colaboradores. Mientras tanto, explora la revista."));
+}catch{message(tr("Our partner collections are being prepared. Browse our magazine while offers are being verified.","Estamos preparando nuestras recomendaciones. Explora la revista mientras verificamos las ofertas."));}
 })();
