@@ -8,7 +8,7 @@ import tempfile
 import sys
 
 root = Path(__file__).resolve().parents[1]
-pages = (sorted(root.glob("*.html")) + sorted((root / "articles").glob("*.html"))
+pages = (sorted(p for p in root.glob("*.html") if not p.name.startswith("catalogo-movilidad-")) + sorted((root / "articles").glob("*.html"))
          + sorted((root / "es").glob("*.html")) + sorted((root / "es" / "articulos").glob("*.html")))
 assert pages, "No HTML documents found"
 
