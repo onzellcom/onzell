@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-11-26",
+  "lastReviewed": "2026-12-04",
   "offers": [
     {
       "merchantId": "132119",
@@ -115,6 +115,118 @@
       "merchantApproved": true,
       "networkApproved": true,
       "reviewedAt": "2026-11-26"
+    },
+    {
+      "merchantId": "130855",
+      "merchantName": "iGarden AI US",
+      "title": "Explore iGarden pool care",
+      "summary": "Browse robotic pool cleaners and other pool care equipment.",
+      "titleEs": "Explora el cuidado de piscinas con iGarden",
+      "summaryEs": "Encuentra robots limpiapiscinas y otros equipos para el cuidado de tu piscina.",
+      "network": "Awin",
+      "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=130855&awinaffid=3165537",
+      "status": "active",
+      "merchantApproved": true,
+      "networkApproved": true,
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "merchantId": "111238",
+      "merchantName": "SunTransfers",
+      "title": "Book an airport transfer",
+      "summary": "Browse ground transportation options for your arrival or departure.",
+      "titleEs": "Reserva un traslado al aeropuerto",
+      "summaryEs": "Consulta opciones de transporte para tu llegada o salida.",
+      "network": "Awin",
+      "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=111238&awinaffid=3165537",
+      "status": "active",
+      "merchantApproved": true,
+      "networkApproved": true,
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "merchantId": "28351",
+      "merchantName": "Alternative Airlines",
+      "title": "Search for your next flight",
+      "summary": "Compare flight options across airlines for your itinerary.",
+      "titleEs": "Busca tu próximo vuelo",
+      "summaryEs": "Compara opciones de distintas aerolíneas para tu itinerario.",
+      "network": "Awin",
+      "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=28351&awinaffid=3165537",
+      "status": "active",
+      "merchantApproved": true,
+      "networkApproved": true,
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "merchantId": "87121",
+      "merchantName": "GoWithGuide US",
+      "title": "Find a local tour guide",
+      "summary": "Explore private tours led by local guides.",
+      "titleEs": "Encuentra un guía local",
+      "summaryEs": "Explora tours privados con guías locales.",
+      "network": "Awin",
+      "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=87121&awinaffid=3165537",
+      "status": "active",
+      "merchantApproved": true,
+      "networkApproved": true,
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "merchantId": "98207",
+      "merchantName": "King Arthur Baking",
+      "title": "Stock your baking pantry",
+      "summary": "Browse flour, baking ingredients and kitchen tools.",
+      "titleEs": "Abastece tu despensa de repostería",
+      "summaryEs": "Explora harinas, ingredientes para hornear y utensilios de cocina.",
+      "network": "Awin",
+      "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=98207&awinaffid=3165537",
+      "status": "active",
+      "merchantApproved": true,
+      "networkApproved": true,
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "merchantId": "94771",
+      "merchantName": "LEVEL8 Cases",
+      "title": "Explore luggage for your next trip",
+      "summary": "Browse carry-ons, checked luggage and luggage sets.",
+      "titleEs": "Explora maletas para tu próximo viaje",
+      "summaryEs": "Encuentra equipaje de mano, maletas para facturar y juegos de maletas.",
+      "network": "Awin",
+      "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=94771&awinaffid=3165537",
+      "status": "active",
+      "merchantApproved": true,
+      "networkApproved": true,
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "merchantId": "128683",
+      "merchantName": "First Ride On (US)",
+      "title": "Find a ride-on toy",
+      "summary": "Browse battery-powered ride-on vehicles for children.",
+      "titleEs": "Encuentra un vehículo de juguete",
+      "summaryEs": "Explora vehículos infantiles de batería.",
+      "network": "Awin",
+      "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=128683&awinaffid=3165537",
+      "status": "active",
+      "merchantApproved": true,
+      "networkApproved": true,
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "merchantId": "115208",
+      "merchantName": "ZenHotels US",
+      "title": "Find a place to stay",
+      "summary": "Browse hotel options for your next destination.",
+      "titleEs": "Encuentra dónde hospedarte",
+      "summaryEs": "Consulta opciones de alojamiento en tu próximo destino.",
+      "network": "Awin",
+      "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=115208&awinaffid=3165537",
+      "status": "active",
+      "merchantApproved": true,
+      "networkApproved": true,
+      "reviewedAt": "2026-12-04"
     }
   ]
 }

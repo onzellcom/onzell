@@ -17,8 +17,10 @@ try{
   const card=document.createElement("article");card.className="offer";
   if(entry.imageUrl){try{const imgUrl=new URL(entry.imageUrl);if(imgUrl.protocol==="https:"){const img=document.createElement("img");img.src=imgUrl.href;img.loading="lazy";img.alt=entry.imageAlt||(tr("Product photo for ","Fotografía del producto ")+entry.title);card.append(img)}}catch{}}
   const merchant=document.createElement("div");merchant.className="merchant";merchant.textContent=entry.merchantName;card.append(merchant);
-  const heading=document.createElement("h2");heading.textContent=entry.title;card.append(heading);
-  if(entry.summary){const p=document.createElement("p");p.textContent=entry.summary;card.append(p)}
+  const title=tr(entry.title,entry.titleEs||entry.title);
+  const summary=tr(entry.summary,entry.summaryEs||entry.summary);
+  const heading=document.createElement("h2");heading.textContent=title;card.append(heading);
+  if(summary){const p=document.createElement("p");p.textContent=summary;card.append(p)}
   const link=document.createElement("a");link.className="button";link.href=target.href;link.rel="sponsored noopener noreferrer";link.target="_blank";link.textContent=tr("Visit merchant (paid link)","Visitar tienda (enlace de afiliado)");card.append(link);
   const note=document.createElement("small");note.textContent=tr("Confirm price, availability and shipping directly with the merchant.","Confirma el precio, la disponibilidad y el envío directamente con el comercio.");card.append(note);
   grid.append(card);count++;
